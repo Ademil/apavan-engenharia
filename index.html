@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APavan Engenharia | Estruturas de Concreto</title>
+  <meta name="description" content="Engenharia estrutural em concreto armado conforme NBR 6118:2023. Projetos, laudos e consultoria técnica." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+          },
+          colors: {
+            gold: '#D4AF37'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body { background:#0b0b0b; }
+    .glass { backdrop-filter: blur(14px); background: rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); }
+  </style>
+</head>
+<body class="text-white min-h-screen flex items-center justify-center">
+
+<!-- Background -->
+<div class="fixed inset-0 -z-10">
+  <img src="https://images.unsplash.com/photo-1590650046871-92c887180603?auto=format&fit=crop&q=80&w=1800" class="w-full h-full object-cover" />
+  <div class="absolute inset-0 bg-black/75"></div>
+</div>
+
+<!-- Card -->
+<main class="w-full max-w-md mx-4 p-8 rounded-2xl glass shadow-2xl">
+
+  <!-- Header -->
+  <header class="text-center mb-6">
+    <img src="foto01.jpg" class="mx-auto w-28 h-28 rounded-full border-4 border-gold object-cover mb-4" />
+    <h1 class="text-2xl font-bold">Ademilton Pavan</h1>
+    <p class="text-gold text-sm font-semibold tracking-widest uppercase">Engenharia Estrutural</p>
+    <p class="text-gray-300 text-xs mt-2">CREA SC 86959-8</p>
+  </header>
+
+  <!-- Especialidades -->
+  <section class="mb-6">
+    <h2 class="text-sm uppercase tracking-widest text-gold mb-3">Atuação Técnica</h2>
+    <ul class="space-y-2 text-sm text-gray-200">
+      <li>✔ Projetos Estruturais em Concreto Armado</li>
+      <li>✔ Verificação conforme NBR 6118:2023</li>
+      <li>✔ Laudos e Pareceres Técnicos</li>
+      <li>✔ Consultoria e Análise Técnica de Projetos (ATP)</li>
+    </ul>
+  </section>
+
+  <!-- Actions -->
+  <section class="grid grid-cols-2 gap-3 mb-6">
+    <a href="https://wa.me/55489999862981" target="_blank" class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/5 hover:bg-gold hover:text-black transition">
+      <i class="fa-brands fa-whatsapp text-2xl mb-2"></i>
+      <span class="text-xs font-semibold">WhatsApp</span>
+    </a>
+    <a href="mailto:apavaneng@gmail.com" class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/5 hover:bg-gold hover:text-black transition">
+      <i class="fa-solid fa-envelope text-2xl mb-2"></i>
+      <span class="text-xs font-semibold">E-mail</span>
+    </a>
+    <a href="https://maps.app.goo.gl/mEogCZDZGaro5fp27" target="_blank" class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/5 hover:bg-gold hover:text-black transition">
+      <i class="fa-solid fa-location-dot text-2xl mb-2"></i>
+      <span class="text-xs font-semibold">Localização</span>
+    </a>
+    <a href="https://apavan.com.br" target="_blank" class="flex flex-col items-center justify-center p-4 rounded-xl bg-white/5 hover:bg-gold hover:text-black transition">
+      <i class="fa-solid fa-globe text-2xl mb-2"></i>
+      <span class="text-xs font-semibold">Site</span>
+    </a>
+  </section>
+
+  <!-- Orçamento Estrutural -->
+  <section class="mb-6">
+    <a href="https://wa.me/55489999862981?text=Ol%C3%A1,%20gostaria%20de%20um%20or%C3%A7amento%20estrutural" target="_blank" class="block w-full text-center py-4 rounded-xl bg-gold text-black font-bold tracking-wide hover:scale-[1.02] transition">
+      SOLICITAR ORÇAMENTO ESTRUTURAL
+    </a>
+  </section>
+
+  <!-- Autoridade Técnica -->
+  <section class="mb-6 text-sm text-gray-200">
+    <h2 class="text-gold uppercase tracking-widest text-xs mb-2">Autoridade Técnica</h2>
+    <ul class="space-y-1">
+      <li>• +10 anos de experiência em estruturas</li>
+      <li>• Especialista em concreto armado</li>
+      <li>• Atuação em Santa Catarina</li>
+      <li>• Projetos, laudos e consultoria técnica</li>
+    </ul>
+  </section>
+
+  <!-- Formulário Técnico de Orçamento Estrutural -->
+  <section class="mb-6">
+    <h2 class="text-gold uppercase tracking-widest text-xs mb-3">Solicitação de Orçamento Estrutural</h2>
+    <form onsubmit="enviarOrcamento(event)" class="space-y-3 text-sm">
+      <select required class="w-full p-3 rounded bg-black/40 border border-white/20 text-white">
+        <option value="">Tipo de obra</option>
+        <option>Residencial unifamiliar</option>
+        <option>Residencial multifamiliar</option>
+        <option>Comercial</option>
+        <option>Industrial</option>
+        <option>Reforço estrutural</option>
+      </select>
+
+      <input type="number" required placeholder="Área aproximada (m²)" class="w-full p-3 rounded bg-black/40 border border-white/20 text-white" />
+
+      <select required class="w-full p-3 rounded bg-black/40 border border-white/20 text-white">
+        <option value="">Padrão construtivo</option>
+        <option>Econômico</option>
+        <option>Médio</option>
+        <option>Alto</option>
+      </select>
+
+      <input type="text" required placeholder="Cidade / Estado" class="w-full p-3 rounded bg-black/40 border border-white/20 text-white" />
+
+      <textarea placeholder="Observações técnicas (opcional)" rows="3" class="w-full p-3 rounded bg-black/40 border border-white/20 text-white"></textarea>
+
+      <button type="submit" class="w-full py-3 rounded-xl bg-gold text-black font-bold tracking-wide hover:scale-[1.02] transition">
+        ENVIAR PARA ANÁLISE TÉCNICA
+      </button>
+    </form>
+
+    <script>
+      function enviarOrcamento(e) {
+        e.preventDefault();
+
+        const form = e.target;
+        const tipo = form.querySelectorAll('select')[0].value;
+        const area = form.querySelector('input[type="number"]').value;
+        const padrao = form.querySelectorAll('select')[1].value;
+        const cidade = form.querySelectorAll('input[type="text"]')[0].value;
+        const obs = form.querySelector('textarea').value;
+
+        const mensagem = `Solicitação de Orçamento Estrutural%0A%0A` +
+          `Tipo de obra: ${tipo}%0A` +
+          `Área aproximada: ${area} m²%0A` +
+          `Padrão construtivo: ${padrao}%0A` +
+          `Cidade/Estado: ${cidade}%0A` +
+          `Observações: ${obs || 'Não informado'}`;
+
+        const telefone = '55489999862981';
+        const url = `https://wa.me/${telefone}?text=${mensagem}`;
+
+        window.open(url, '_blank');
+      }
+    </script>
+  </section>
+
+  <!-- Destaque -->
+  <section class="rounded-xl overflow-hidden mb-6">
+    <img src="Prédio.png" class="w-full h-40 object-cover" />
+    <div class="p-4 bg-white/5">
+      <h3 class="font-semibold">Projeto Estrutural – Concreto Armado</h3>
+      <p class="text-xs text-gray-300 mt-1">Dimensionamento técnico e segurança estrutural</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-[10px] text-gray-400 uppercase tracking-widest">
+    © 2025 APavan Engenharia • Estruturas
+  </footer>
+
+</main>
+</body>
+</html>
